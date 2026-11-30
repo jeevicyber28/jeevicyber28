@@ -106,9 +106,12 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
   <img src="https://skillicons.dev/icons?i=python,java,bash,c,cpp,linux,kali,docker,git,github,fastapi,react,postgres,sqlite,wireshark&perline=8&theme=dark" alt="Technical Arsenal"/>
 </a>
 
+
+
+
 <br><br>
 
-### 💻 Languages & Scripting
+### 💻 Languages & Scriptings
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
@@ -117,7 +120,7 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 
 <br>
 
-### 🛡️ Security Operations & Defense
+### 🛡️ Security Operations & Defenses
 <img src="https://img.shields.io/badge/SOC%20Operations-Level%201%2F2-ef4444?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="SOC"/>
 <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk"/>
 <img src="https://img.shields.io/badge/Wazuh%20SIEM-00A4E4?style=for-the-badge&logo=wazuh&logoColor=white" alt="Wazuh"/>
@@ -126,7 +129,7 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 
 <br>
 
-### ⚔️ Offensive Security & Analysis Tools
+### ⚔️ Offensive Security & Analysis Tool
 <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
 <img src="https://img.shields.io/badge/Nmap-1E90FF?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap"/>
