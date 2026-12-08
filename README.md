@@ -13,7 +13,6 @@
        alt="Jeeviraj V - Cybersecurity Analyst"/>
 </a>
 
-
 <br><br>
 
 # Hi there, I'm <span style="color:#ef4444;">Jeeviraj V</span> 🛡️
@@ -69,7 +68,6 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 - ⚔️ **Tournament Competitor:** Core member & captain of **Team BitBr34kers**, competing in 24-hour national hackathons, offline Grand Finales, and international CTF tournaments across Web Exploitation, Reverse Engineering, Cryptography, Forensics, and OSINT.
 - 💼 **Industry Experience:** Completed hands-on security internships with **SkillCraft Technology**, **Prodigy InfoTech**, **BCBuzz Technologies**, and earned internship offers through championship wins (**AURA CTF**, **Mirage CTF / K7 Academy**, **$N1PH3RS 3.0**).
 
-
 ---
 
 ## 🏆 CTF & Hackathon Hall of Fame
@@ -107,12 +105,9 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
   <img src="https://skillicons.dev/icons?i=python,java,bash,c,cpp,linux,kali,docker,git,github,fastapi,react,postgres,sqlite,wireshark&perline=8&theme=dark" alt="Technical Arsenal"/>
 </a>
 
-
-
-
 <br><br>
 
-### 💻 Languages & Scriptings
+### 💻 Languages & Scripting
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
@@ -130,7 +125,7 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 
 <br>
 
-### ⚔️ Offensive Security & Analysis Tool
+### ⚔️ Offensive Security & Analysis Tools
 <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
 <img src="https://img.shields.io/badge/Nmap-1E90FF?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap"/>
@@ -176,9 +171,6 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 
 ---
 
-
-...
-
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -190,7 +182,6 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeevicyber28&layout=compact&theme=dark&hide_border=true&bg_color=0b0f19&title_color=ef4444&text_color=e2e8f0"
      alt="Top Languages"
      height="165"/>
-................................................................................................................
 <br><br>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=jeevicyber28&theme=dark&hide_border=true&background=0b0f19&ring=ef4444&fire=ef4444&currStreakLabel=ef4444"
@@ -198,13 +189,11 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 
 </div>
 
-----
+---
 
 ## 🐍 Contribution Activity
 
 <div align="center">
-...
-....
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
@@ -216,16 +205,11 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 </picture>
 
 </div>
-..
 ---
-..
 ## 📬 Let's Connect & Collaborate
 
 <div align="center">
-...
 
-  .
-  .
 <a href="https://jeevicyber28.github.io/">
   <img src="https://img.shields.io/badge/Portfolio-jeevicyber28.github.io-ef4444?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"/>
 </a>
@@ -238,7 +222,6 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
   <img src="https://img.shields.io/badge/Email-jeevicyber28%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-
 <br><br>
 > *"The quieter you become, the more you are able to hear."*  
 > *Defending digital infrastructure with precision, vigilance, and persistence.*
@@ -250,5 +233,3 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 
 </div>
 
-
-.....
