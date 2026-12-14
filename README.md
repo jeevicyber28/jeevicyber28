@@ -42,6 +42,8 @@
 
 <br><br>
 
+
+
 <!-- ===================== 3D STATUS BADGES ===================== -->
 <img src="https://komarev.com/ghpvc/?username=jeevicyber28&label=Profile%20Views&color=ef4444&style=flat-square" alt="Profile Views"/>
 <img src="https://img.shields.io/badge/CGPA-8.01%20%7C%200%20Arrears-ef4444?style=flat-square" alt="CGPA"/>
@@ -70,7 +72,7 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 
 ---
 
-## 🏆 CTF & Hackathon Hall of Fame
+## 🏆 CTF & Hackathon Hall of Fames
 
 <div align="center">
 
@@ -107,7 +109,7 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 
 <br><br>
 
-### 💻 Languages & Scripting
+### 💻 Languages & Scriptings
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
@@ -136,6 +138,8 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 ---
 
 ## 🚀 Featured Repositories & Security Projects
+
+
 
 <div align="center">
 
