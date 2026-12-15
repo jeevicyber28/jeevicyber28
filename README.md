@@ -72,12 +72,13 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 
 ---
 
-## 🏆 CTF & Hackathon Hall of Fames
+## 🏆 CTF & Hackathon Hall of Fame
 
 <div align="center">
 
 | 🏆 Tournament | 📍 Host / Organization | 🏅 Standing / Result | ⚡ Highlights & Rewards |
 |:---|:---|:---:|:---|
+
 | **AURA CTF** | Mahendra Engineering College | **🥇 1st Place Champion** | 6-Hour CTF, **Won Cybersecurity Internship Offer** & Trophy |
 | **Mirage CTF 2.0** | Amrita Vishwa Vidyapeetham | **🏆 1st Prize Winner** | 16-Hour Hackathon, **Rank #1 (9,108 pts & 53 solves)** |
 | **Hackers Gambit CTF** | Jaihind College of Engg, Maharashtra | **🎯 Rank #10 / Grand Finale Selected** | **Selected for 24-Hour Offline Grand Finale** (34,050 pts, 64 solves) |
@@ -138,7 +139,6 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 ---
 
 ## 🚀 Featured Repositories & Security Projects
-
 
 
 <div align="center">
