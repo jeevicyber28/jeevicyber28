@@ -66,7 +66,7 @@
 I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **B.E. in Computer Science and Engineering (Cyber Security)** at **Sri Shakthi Institute of Engineering and Technology, Coimbatore (2024–2028)** with an **8.01 CGPA**.
 
 - 🎯 **Hands-on Security Focus:** SOC Operations, Incident Response, Log Analysis, Network Threat Hunting, and Web Penetration Testing.
-- 🛡️ **Defensive & SIEM Operations:** Building automated alert triage workflows and detection pipelines with **Splunk**, **Wazuh**, and **Linux/Sysmon**.
+- 🛡️ **Defensive & SIEM Operations:** Hands-on **SOC L1** monitoring, alert triage, and log analysis with **Wazuh SIEM** and **Linux**.
 - ⚔️ **Tournament Competitor:** Core member & captain of **Team BitBr34kers**, competing in 24-hour national hackathons, offline Grand Finales, and international CTF tournaments across Web Exploitation, Reverse Engineering, Cryptography, Forensics, and OSINT.
 - 💼 **Industry Experience:** Completed hands-on security internships with **SkillCraft Technology**, **Prodigy InfoTech**, **BCBuzz Technologies**, and earned internship offers through championship wins (**AURA CTF**, **Mirage CTF / K7 Academy**, **$N1PH3RS 3.0**).
 
@@ -113,35 +113,37 @@ I am a **Cybersecurity undergraduate & Ethical Hacker** currently pursuing my **
 
 <!-- Isometric Skill Icons (Dark Theme) -->
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,java,bash,c,cpp,linux,kali,docker,git,github,fastapi,react,postgres,sqlite,wireshark&perline=8&theme=dark" alt="Technical Arsenal"/>
+  <img src="https://skillicons.dev/icons?i=python,java,mysql,linux,kali,git,github&perline=7&theme=dark" alt="Technical Arsenal"/>
 </a>
 
 <br><br>
 
-### 💻 Languages & Scripting
-<img src="https://img.shields.io/badge/Python-0891b2?style=for-the-badge&labelColor=090714&logo=python&logoColor=67e8f9" alt="Python"/>
-<img src="https://img.shields.io/badge/Java-d97706?style=for-the-badge&labelColor=090714&logo=openjdk&logoColor=fcd34d" alt="Java"/>
-<img src="https://img.shields.io/badge/Bash-059669?style=for-the-badge&labelColor=090714&logo=gnubash&logoColor=4ade80" alt="Bash"/>
-<img src="https://img.shields.io/badge/SQL-0284c7?style=for-the-badge&labelColor=090714&logo=mysql&logoColor=7dd3fc" alt="SQL"/>
-<img src="https://img.shields.io/badge/C%2FC%2B%2B-7c3aed?style=for-the-badge&labelColor=090714&logo=c%2B%2B&logoColor=e0f2fe" alt="C/C++"/>
+### 💻 Languages & Databases
+<img src="https://img.shields.io/badge/Python-Strong-0891b2?style=for-the-badge&labelColor=090714&logo=python&logoColor=67e8f9" alt="Python Strong"/>
+<img src="https://img.shields.io/badge/SQL-Strong-0284c7?style=for-the-badge&labelColor=090714&logo=mysql&logoColor=7dd3fc" alt="SQL Strong"/>
+<img src="https://img.shields.io/badge/Java-Basics-d97706?style=for-the-badge&labelColor=090714&logo=openjdk&logoColor=fcd34d" alt="Java Basics"/>
 
 <br>
 
 ### 🛡️ Security Operations & Defense
-<img src="https://img.shields.io/badge/SOC%20Operations-Level%201%2F2-e11d48?style=for-the-badge&labelColor=090714&logo=securityscorecard&logoColor=fda4af" alt="SOC"/>
-<img src="https://img.shields.io/badge/Splunk-db2777?style=for-the-badge&labelColor=090714&logo=splunk&logoColor=fff1f2" alt="Splunk"/>
-<img src="https://img.shields.io/badge/Wazuh%20SIEM-0891b2?style=for-the-badge&labelColor=090714&logo=wazuh&logoColor=67e8f9" alt="Wazuh"/>
-<img src="https://img.shields.io/badge/Incident%20Response-DFIR-e11d48?style=for-the-badge&labelColor=090714" alt="IR"/>
-<img src="https://img.shields.io/badge/Threat%20Hunting-Proactive-059669?style=for-the-badge&labelColor=090714" alt="Threat Hunting"/>
+<img src="https://img.shields.io/badge/SOC%20Operations-Level%201-e11d48?style=for-the-badge&labelColor=090714&logo=securityscorecard&logoColor=fda4af" alt="SOC Level 1"/>
+<img src="https://img.shields.io/badge/Wazuh-SIEM-0891b2?style=for-the-badge&labelColor=090714" alt="Wazuh SIEM"/>
 
 <br>
 
-### ⚔️ Offensive Security & Analysis Tools
-<img src="https://img.shields.io/badge/Burp%20Suite-e11d48?style=for-the-badge&labelColor=090714&logo=burpsuite&logoColor=fda4af" alt="Burp Suite"/>
-<img src="https://img.shields.io/badge/Wireshark-0891b2?style=for-the-badge&labelColor=090714&logo=wireshark&logoColor=67e8f9" alt="Wireshark"/>
-<img src="https://img.shields.io/badge/Nmap-0284c7?style=for-the-badge&labelColor=090714&logo=nmap&logoColor=7dd3fc" alt="Nmap"/>
-<img src="https://img.shields.io/badge/Autopsy%20Forensics-475569?style=for-the-badge&labelColor=090714&logo=datagrip&logoColor=e0f2fe" alt="Autopsy"/>
-<img src="https://img.shields.io/badge/Ghidra-Binary%20Analysis-7c3aed?style=for-the-badge&labelColor=090714" alt="Ghidra"/>
+### ⚔️ Security & Analysis Tools
+<img src="https://img.shields.io/badge/Burp%20Suite-Web%20Testing-e11d48?style=for-the-badge&labelColor=090714&logo=burpsuite&logoColor=fda4af" alt="Burp Suite"/>
+<img src="https://img.shields.io/badge/Wireshark-Packet%20Analysis-0891b2?style=for-the-badge&labelColor=090714&logo=wireshark&logoColor=67e8f9" alt="Wireshark"/>
+<img src="https://img.shields.io/badge/Nmap-Network%20Scanning-0284c7?style=for-the-badge&labelColor=090714" alt="Nmap"/>
+<img src="https://img.shields.io/badge/Autopsy-Forensics-475569?style=for-the-badge&labelColor=090714" alt="Autopsy Forensics"/>
+
+<br>
+
+### 🖥️ Platforms & Version Control
+<img src="https://img.shields.io/badge/Linux-OS-059669?style=for-the-badge&labelColor=090714&logo=linux&logoColor=4ade80" alt="Linux"/>
+<img src="https://img.shields.io/badge/Kali%20Linux-Security%20OS-7c3aed?style=for-the-badge&labelColor=090714&logo=kalilinux&logoColor=e0f2fe" alt="Kali Linux"/>
+<img src="https://img.shields.io/badge/Git-Version%20Control-e11d48?style=for-the-badge&labelColor=090714&logo=git&logoColor=fda4af" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-Collaboration-0891b2?style=for-the-badge&labelColor=090714&logo=github&logoColor=67e8f9" alt="GitHub"/>
 
 </div>
 
