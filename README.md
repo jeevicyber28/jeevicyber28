@@ -3,12 +3,12 @@
 <!-- ===================== 3D WAVING TOP BANNER ===================== -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f19,45:1f2937,75:991b1b,100:ef4444&height=190&section=header&text=JEEVIRAJ%20V&fontSize=40&fontAlignY=36&desc=Cybersecurity%20Analyst%20%E2%80%A2%20Ethical%20Hacker%20%E2%80%A2%20SOC%20Analyst&descFontSize=16&descAlignY=58&fontColor=ffffff" width="100%" alt="Jeeviraj V 3D Banner"/>
 
-<!-- ===================== GAMING & CYBER WORKSTATION SETUP ===================== -->
+<!-- ===================== 3D ANIMATED GAMING & CYBER WORKSTATION ===================== -->
 <br>
 <a href="https://jeevicyber28.github.io/">
-  <img src="https://raw.githubusercontent.com/jeevicyber28/jeevicyber28/main/gaming-setup.png"
-       width="560"
-       alt="Jeeviraj V - Gaming and Cybersecurity Workstation Setup"/>
+  <img src="https://raw.githubusercontent.com/jeevicyber28/jeevicyber28/main/cyber-setup-3d.svg"
+       width="100%"
+       alt="Jeeviraj V - 3D Animated Gaming and Cybersecurity Workstation"/>
 </a>
 
 <br><br>
