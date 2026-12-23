@@ -3,14 +3,12 @@
 <!-- ===================== 3D WAVING TOP BANNER ===================== -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f19,45:1f2937,75:991b1b,100:ef4444&height=190&section=header&text=JEEVIRAJ%20V&fontSize=40&fontAlignY=36&desc=Cybersecurity%20Analyst%20%E2%80%A2%20Ethical%20Hacker%20%E2%80%A2%20SOC%20Analyst&descFontSize=16&descAlignY=58&fontColor=ffffff" width="100%" alt="Jeeviraj V 3D Banner"/>
 
-<!-- ===================== 3D FLOATING PROFILE AVATARS ===================== -->
+<!-- ===================== GAMING & CYBER WORKSTATION SETUP ===================== -->
 <br>
 <a href="https://jeevicyber28.github.io/">
-  <img src="https://raw.githubusercontent.com/jeevicyber28/jeevicyber28/main/profile.jpg"
-       width="145"
-       height="145"
-       style="border-radius:50%; border:3.5px solid #ef4444; box-shadow:0 15px 35px rgba(239,68,68,0.55), 0 0 25px rgba(239,68,68,0.35); object-fit:cover;"
-       alt="Jeeviraj V - Cybersecurity Analyst"/>
+  <img src="https://raw.githubusercontent.com/jeevicyber28/jeevicyber28/main/gaming-setup.png"
+       width="560"
+       alt="Jeeviraj V - Gaming and Cybersecurity Workstation Setup"/>
 </a>
 
 <br><br>
