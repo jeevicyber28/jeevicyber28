@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 28" width="100%" height="28" role="img" aria-label="Synthwave cyber divider">
+  <defs>
+    <linearGradient id="railGlow" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="920" y2="0">
+      <stop offset="0%" stop-color="#090714" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#fb7185" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#67e8f9" stop-opacity="1"/>
+      <stop offset="84%" stop-color="#fb7185" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#090714" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="railCore" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="920" y2="0">
+      <stop offset="0%" stop-color="#090714" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#191026" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#090714" stop-opacity="0.96"/>
+      <stop offset="88%" stop-color="#191026" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#090714" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pulseCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#67e8f9" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff1f2" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#67e8f9" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pulseCoral" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fda4af" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="railClip">
+      <rect x="64" y="0" width="832" height="28"/>
+    </clipPath>
+
+    <filter id="neon" x="-10%" y="-200%" width="120%" height="500%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Subtle dark cyber rail for crisp contrast in both GitHub Light and Dark themes -->
+  <rect x="40" y="10" width="880" height="8" rx="4" fill="url(#railCore)"/>
+
+  <!-- Soft neon glow beam + crisp inner horizon line (using rect for universal SVG renderer support) -->
+  <rect x="56" y="12.75" width="848" height="2.5" rx="1.25" fill="url(#railGlow)" filter="url(#neon)" opacity="0.72"/>
+  <rect x="80" y="13.4" width="800" height="1.2" rx="0.6" fill="url(#railGlow)"/>
+
+  <!-- Animated energy pulses gliding cleanly within the rail -->
+  <g clip-path="url(#railClip)">
+    <rect x="-120" y="12.6" width="130" height="2.8" rx="1.4" fill="url(#pulseCyan)" filter="url(#neon)">
+      <animate attributeName="x" from="-120" to="960" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="960" y="12.6" width="110" height="2.8" rx="1.4" fill="url(#pulseCoral)" filter="url(#neon)" opacity="0.9">
+      <animate attributeName="x" from="960" to="-110" dur="4.6s" begin="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- HUD side tick brackets -->
+  <g stroke="#fb7185" stroke-width="1.3" opacity="0.92">
+    <line x1="168" y1="8.5" x2="168" y2="19.5"/>
+    <line x1="176" y1="10.5" x2="176" y2="17.5" stroke="#67e8f9"/>
+    <line x1="784" y1="10.5" x2="784" y2="17.5" stroke="#67e8f9"/>
+    <line x1="792" y1="8.5" x2="792" y2="19.5"/>
+  </g>
+
+  <!-- Center glowing cyber diamond emblem -->
+  <g transform="translate(480, 14)" filter="url(#neon)">
+    <polygon points="0,-8 8,0 0,8 -8,0" fill="#090714" stroke="#67e8f9" stroke-width="1.6"/>
+    <polygon points="0,-4 4,0 0,4 -4,0" fill="#fb7185">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="2.2s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="-18" cy="0" r="1.7" fill="#fcd34d" opacity="0.95">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="18" cy="0" r="1.7" fill="#fcd34d" opacity="0.95">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
