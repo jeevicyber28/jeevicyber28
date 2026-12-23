@@ -6,9 +6,9 @@
 <!-- ===================== 3D ANIMATED GAMING & CYBER WORKSTATION ===================== -->
 <br>
 <a href="https://jeevicyber28.github.io/">
-  <img src="https://raw.githubusercontent.com/jeevicyber28/jeevicyber28/main/cyber-setup-3d.svg"
+  <img src="https://raw.githubusercontent.com/jeevicyber28/jeevicyber28/main/cyber-character-3d.svg"
        width="100%"
-       alt="Jeeviraj V - 3D Animated Gaming and Cybersecurity Workstation"/>
+       alt="Jeeviraj V - 3D Animated Cyber Profile"/>
 </a>
 
 <br><br>
